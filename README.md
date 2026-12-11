@@ -79,8 +79,9 @@ s.close()
 ```
 
 ## OUTPUT
-<img width="1042" height="638" alt="image" src="https://github.com/user-attachments/assets/2a08bd21-1677-43e2-9426-589eb0e306f3" />
-<img width="527" height="288" alt="image" src="https://github.com/user-attachments/assets/1e9155ad-17d8-4493-984b-b3e37f5652b5" />
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/e74a0ad5-38c2-4af3-9325-cf8f9b1d63d7" />
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/4560874b-a27e-4bbd-b007-9707132bcfcd" />
+
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
